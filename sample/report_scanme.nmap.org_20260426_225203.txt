@@ -1,0 +1,34 @@
+Section 1 — Subdomains Found
+----------------------------------------
+No subdomains found via crt.sh
+
+Section 2 — Port Scan Results
+----------------------------------------
+[OPEN  ]    22/tcp  SSH           HIGH
+[CLOSED]    21/tcp  FTP         
+[CLOSED]    23/tcp  Telnet      
+[CLOSED]   143/tcp  IMAP        
+[CLOSED]  3389/tcp  RDP         
+[OPEN  ]    80/tcp  HTTP          MEDIUM
+[CLOSED]   135/tcp  RPC         
+[CLOSED]   993/tcp  IMAPS       
+[CLOSED]   445/tcp  SMB         
+[CLOSED]  1433/tcp  MSSQL       
+[CLOSED]  3306/tcp  MySQL       
+[CLOSED]   995/tcp  POP3S       
+[CLOSED]  8443/tcp  HTTPS-ALT   
+[CLOSED]  5900/tcp  VNC         
+[CLOSED]    53/tcp  DNS         
+[CLOSED]    25/tcp  SMTP        
+[CLOSED]   110/tcp  POP3        
+[CLOSED]   443/tcp  HTTPS       
+[CLOSED]   139/tcp  NetBIOS     
+[CLOSED]  8080/tcp  HTTP-ALT    
+
+Section 3 — Summary
+----------------------------------------
+RECONKIT SUMMARY — scanme.nmap.org — 2026-04-26 22:52
+Subdomains found: 0
+Open ports: 2 (1 high risk, 1 medium, 0 low, 0 safe)
+High risk findings: port 22 (SSH) — REVIEW REQUIRED
+Scan duration: 2s
